@@ -1,0 +1,50 @@
+<p align="center"><img src="assets/logo.png" width="96" alt="logo"></p>
+
+# Sonic Pico Park Modding Tool
+
+**v1.0 · Windows x64 · C++ / Win32** · Author: **Aksely_**
+
+## Русский
+
+Программа для создания модов Sonic Pico Park. Собирает баннер, сведения о моде и ваши файлы в ZIP-архив для [Sonic Pico Park Mod Manager](https://github.com/SmileyWorld/Sonic-Pico-Park-Mod-Manager).
+
+### Использование
+1. Скачайте `SPP-Modding-Tool-Setup.exe` из раздела Releases и установите.
+2. Выберите баннер, заполните поля, добавьте PNG-файлы или папку.
+3. Нажмите «Создать мод» и импортируйте полученный ZIP в менеджер.
+
+Имя и размер каждого PNG должны совпадать с оригинальной текстурой игры.
+
+*Программа создана с использованием ИИ (Claude от Anthropic).*
+
+## English
+
+A tool for making Sonic Pico Park mods. It packs a banner, mod details and your files into a ZIP archive for Sonic Pico Park Mod Manager.
+
+1. Download `SPP-Modding-Tool-Setup.exe` from Releases and install it.
+2. Choose a banner, fill in the fields, add PNG files or a folder.
+3. Click **Create mod** and import the ZIP into the manager.
+
+Each PNG must match the name and size of the original game texture.
+
+*This program was made with the help of AI (Claude by Anthropic).*
+
+## Mod format / Формат мода
+
+```
+MyMod.zip
+├── mod.json
+├── banner.png
+└── assets.zip
+```
+
+## Build / Сборка
+
+Linux, MinGW-w64 + NSIS:
+
+```sh
+sh build.sh
+```
+
+---
+Unofficial fan project, not affiliated with SEGA or TECOPARK. / Неофициальный фанатский проект.
