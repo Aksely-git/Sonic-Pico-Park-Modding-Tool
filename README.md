@@ -2,7 +2,7 @@
 
 # Sonic Pico Park Modding Tool
 
-**v1.0 · Windows x64 · C++ / Win32** · Author: **Aksely_**
+**v2.0 · Windows x64 · C++ / Win32** · Author: **Aksely_**
 
 ## Русский
 
@@ -28,6 +28,12 @@ A tool for making Sonic Pico Park mods. It packs a banner, mod details and your 
 Each PNG must match the name and size of the original game texture.
 
 *This program was made with the help of AI (Claude by Anthropic).*
+
+## 2.0
+
+- Проверка имён и размеров текстур (укажите папку игры в настройках). / Texture name and size check (set the game folder in Settings).
+- Перетаскивание файлов и папок. / Drag and drop.
+- Удаление выбранных файлов. / Remove selected files.
 
 ## Mod format / Формат мода
 
