@@ -22,7 +22,7 @@ Section
   CreateShortcut "$DESKTOP\${N}.lnk" "$INSTDIR\SppModdingTool.exe"
   CreateShortcut "$SMPROGRAMS\${N}.lnk" "$INSTDIR\SppModdingTool.exe"
   WriteRegStr HKCU "${U}" "DisplayName" "${N}"
-  WriteRegStr HKCU "${U}" "DisplayVersion" "1.0"
+  WriteRegStr HKCU "${U}" "DisplayVersion" "2.0"
   WriteRegStr HKCU "${U}" "Publisher" "Aksely_"
   WriteRegStr HKCU "${U}" "UninstallString" '"$INSTDIR\uninstall.exe"'
 SectionEnd
