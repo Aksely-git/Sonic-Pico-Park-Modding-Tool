@@ -2,7 +2,7 @@
 
 # Sonic Pico Park Modding Tool
 
-**v2.0 · Windows x64 · C++ / Win32** · Author: **Aksely_**
+**v2.1 · Windows x64 · C++ / Win32** · Author: **Aksely_**
 
 ## Русский
 
@@ -35,13 +35,19 @@ Each PNG must match the name and size of the original game texture.
 - Перетаскивание файлов и папок. / Drag and drop.
 - Удаление выбранных файлов. / Remove selected files.
 
+## 2.1
+
+- Сохранение мода в ZIP или SPP. / Save mods as ZIP or SPP.
+- Открытие .sppproj двойным щелчком, свой значок. / Open .sppproj by double-click, new file icon.
+- Настройка цветов и шрифта. / Custom colors and font.
+
 ## Mod format / Формат мода
 
 ```
 MyMod.zip
 ├── mod.json
 ├── banner.png
-└── assets.zip
+└── assets.spp      (ZIP inside / внутри обычный ZIP)
 ```
 
 ## Build / Сборка
